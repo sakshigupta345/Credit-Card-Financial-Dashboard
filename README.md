@@ -6,24 +6,26 @@ This project demonstrates the development of an interactive financial dashboard 
 * To develop a comprehensive credit card weekly dashboard that provides real-time insights into key performance metrics and trends, enabling stakeholders to monitor and analyze credit card operations effectively
 * Empowering stakeholders to track financial health instantly and make faster, data-backed decisions without manual reporting delays.
 
-
 ## 🧩 Dataset
 
-The dataset contains two csv files.
-1. Credit card data
-2. Customer data
+The dataset contains two CSV files.
+1. Credit card data (10,000+ rows, 18 columns)
+2. Customer data (10,000+ rows, 15 columns)
 
 
 ## 🛠️ Tech Stack
 
 * SQL relational database
-
 * Power BI, DAX, Power Query, Visualisation
 
 * **Data Modeling:**
 
-  * Create tables in SQL
+  * Create tables in SQL 
   * Import CSV file into SQL
+[SqlScript](https://github.com/sakshigupta345/Credit-Card-Financial-Dashboard/blob/f1a0b2cf722a7949ee677ac1dd5ebb9bc4fab7f2/SQL%20Query%20-%20Financial%20Dashboard%20Data.sql)
+  * Model view in Power BI
+    <img width="1120" height="526" alt="image" src="https://github.com/user-attachments/assets/ff1bd550-02ec-494d-9b75-6558eced10d7" />
+
 
 ## DAX Queries
 
@@ -72,6 +74,8 @@ wow_revenue = DIVIDE(([Current_week_Revenue]-[Previous_week_Revenue]), [Previous
 
 #  📅Visualisation - Power BI Interactive Dashboard
 
+[Power BI dashboard](https://github.com/sakshigupta345/Credit-Card-Financial-Dashboard/blob/f1a0b2cf722a7949ee677ac1dd5ebb9bc4fab7f2/Credit_Card_Report.pbix)
+
 ### Credit Card Transaction Report
 <img width="1368" height="777" alt="image" src="https://github.com/user-attachments/assets/e159b447-fec0-4753-a2b5-0773388ac874" />
 
@@ -90,7 +94,10 @@ wow_revenue = DIVIDE(([Current_week_Revenue]-[Previous_week_Revenue]), [Previous
 * Overall Activation rate is 57.50%
 * Overall Delinquent rate is 6.06%
 
+## 💡 Business Recommendations
 
+* Launch Tailored Rewards & Card Perks for Female Cardholders: With Female customers contributing $26M in revenue (trailing Male customers at $31M by $5M) and 93% of all transactions concentrated in Blue and Silver tiers, introduce women-centric cashback categories (e.g., wellness, retail, lifestyle, and family spending).
+* While the 30–40 age group contributes $10M — less than half of the peak 40–50 cohort ($25M - this demographic is entering peak earning and family-spending years. Launch milestone-based credit limit upgrades, EMI/travel cashback perks, and Blue-to-Silver/Gold card upgrade incentives to scale their average spend toward 40–50 cohort levels.
 
 
 
